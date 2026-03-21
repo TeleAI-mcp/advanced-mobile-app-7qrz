@@ -1,2 +1,3 @@
-# advanced-mobile-app-7qrz
-Automated issue comment bot repository
+# Advanced Mobile App 7Qrz
+
+Automated issue comment bot repository.
